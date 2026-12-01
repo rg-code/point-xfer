@@ -1,183 +1,7 @@
 {
-  "updatedAt": "2026-11-21T03:15:38.125Z",
+  "updatedAt": "2026-12-01T07:00:13.425Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "c1-flyingblue-20",
-      "from": "c1",
-      "to": "flyingblue",
-      "bonus": 20,
-      "start": null,
-      "end": "2026-11-30",
-      "firstSeen": "2026-11-01",
-      "sources": [
-        {
-          "title": "Capital One Launches 20% Transfer Bonus Air France/KLM Flying Blue",
-          "url": "https://awardwallet.com/news/capital-one-rewards/flying-blue-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "Capital One: 20% Transfer Bonus To AirFrance/KLM Flying Blue (1:1.2)",
-          "url": "https://www.doctorofcredit.com/capital-one-20-transfer-bonus-to-airfrance-klm-flying-blue-11-2-4/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "20% transfer bonus to Air France / KLM Flying Blue from Capital One",
-          "url": "https://frequentmiler.com/20-transfer-bonus-to-air-france-klm-flying-blue-from-capital-one/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Transfer Capital One Miles To Air France-KLM Flying Blue With 20% Bonus: Worth It?",
-          "url": "https://onemileatatime.com/deals/capital-one-flying-blue-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        },
-        {
-          "title": "Capital One Offering 20% Transfer Bonus to Flying Blue [Until November 30]",
-          "url": "https://upgradedpoints.com/news/capital-one-flying-blue-transfer-bonus/",
-          "feed": "Upgraded Points"
-        }
-      ],
-      "endSource": "https://awardwallet.com/news/capital-one-rewards/flying-blue-transfer-bonus/"
-    },
-    {
-      "id": "amex-virgin-30",
-      "from": "amex",
-      "to": "virgin",
-      "bonus": 30,
-      "start": null,
-      "end": "2026-11-30",
-      "firstSeen": "2026-11-02",
-      "sources": [
-        {
-          "title": "Offer page",
-          "url": "https://rewards.americanexpress.com/myca/loyalty/us/catalog/view/ptlanding/detail/5629f184e4b0b3d3bd79cc43?tier=PR&intlink=us-mr-c463%7Cweb%7Caw%7Cmr%7Cxferair%7Cprtb&mrk=BC4EE450F1BA9CE370EF63D1528F966E",
-          "feed": "rewards.americanexpress.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://global.americanexpress.com/rewards/transfer",
-          "feed": "global.americanexpress.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://www.virginatlantic.com/en-US/flying-club/spend-points/reward-seats/saver-reward-seats",
-          "feed": "virginatlantic.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://www.virginatlantic.com/en-US/flying-club/airline-partners/delta-air-lines",
-          "feed": "virginatlantic.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://www.virginatlantic.com/en-US/flying-club/airline-partners/all-nippon-airways",
-          "feed": "virginatlantic.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://global.americanexpress.com/rewards/transfer?utm_campaign=the-points-guy&utm_content=409359&utm_medium=syndication&utm_source=The+Points+Guy",
-          "feed": "global.americanexpress.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://www.americanexpress.com/content/dam/amex/us/rewards/membership-rewards/mr-terms-conditions-september-2026.pdf?mrlinknav=footer-tandc&utm_campaign=the-points-guy&utm_content=409359&utm_medium=syndication&utm_source=The+Points+Guy",
-          "feed": "americanexpress.com"
-        },
-        {
-          "title": "Offer page",
-          "url": "https://www.virginatlantic.com/en-US",
-          "feed": "virginatlantic.com"
-        },
-        {
-          "title": "Transfer Amex Membership Rewards Points to Virgin Atlantic Flying Club With a 30% Bonus",
-          "url": "https://awardwallet.com/news/amex-membership-rewards/virgin-atlantic-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "American Express Transfer Bonus: 30% To Virgin Atlantic",
-          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-virgin-atlantic-8/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Get a 30% bonus transferring Amex Membership Rewards to Virgin Atlantic",
-          "url": "https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-virgin-atlantic/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "30% Transfer Bonus From Amex Membership Rewards to Virgin Atlantic Flying Club",
-          "url": "https://upgradedpoints.com/news/amex-virgin-atlantic-transfer-bonus/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "Transfer Amex Points To Virgin Atlantic Flying Club With 30% Bonus: Worth It?",
-          "url": "https://onemileatatime.com/deals/amex-virgin-atlantic-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        },
-        {
-          "title": "It’s Back: Transfer Bonus From Amex Membership Rewards® to Virgin Atlantic Flying Club",
-          "url": "https://upgradedpoints.com/news/american-express-virgin-atlantic-transfer-bonus/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "How to book your dream trip to London with the American Express and Virgin Atlantic Flying Club 30% transfer bonus",
-          "url": "https://thepointsguy.com/loyalty-programs/amex-virgin-transfer-bonus-dream-trip/",
-          "feed": "The Points Guy"
-        },
-        {
-          "title": "How I’d Fly to London With Virgin Atlantic for 5,000 Amex Points",
-          "url": "https://upgradedpoints.com/news/amex-virgin-atlantic-transfer-bonus-london/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "3 Best Ways To Use Virgin Atlantic Points With Amex’s 30% Transfer Bonus",
-          "url": "https://upgradedpoints.com/news/best-ways-use-virgin-atlantic-points-amex-transfer-bonus/",
-          "feed": "Upgraded Points"
-        }
-      ],
-      "endSource": "https://awardwallet.com/news/amex-membership-rewards/virgin-atlantic-transfer-bonus/"
-    },
-    {
-      "id": "citi-turkish-40",
-      "from": "citi",
-      "to": "turkish",
-      "bonus": 40,
-      "start": null,
-      "end": "2026-11-30",
-      "firstSeen": "2026-11-03",
-      "endSource": "https://upgradedpoints.com/news/citi-points-turkish-airlines-transfer-bonus/",
-      "sources": [
-        {
-          "title": "Offer page",
-          "url": "https://www.turkishairlines.com/en-us/miles-and-smiles/campaigns/earn-40-percent-extra-miles-with-citi/index.html",
-          "feed": "turkishairlines.com"
-        },
-        {
-          "title": "Transfer Citi ThankYou® Points to Turkish Miles & Smiles With a 40% Transfer Bonus",
-          "url": "https://awardwallet.com/news/citi-thankyou-rewards/turkish-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "Get a 40% transfer bonus from Citi ThankYou to Turkish Miles&Smiles",
-          "url": "https://frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesandsmiles/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Citi ThankYou Points 40% Transfer Bonus To Turkish Airlines Miles & Smiles (1:1.4)",
-          "url": "https://www.doctorofcredit.com/citi-thankyou-points-40-transfer-bonus-to-turkish-airlines-miles-smiles-11-4-2/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Get a 40% Bonus When You Transfer Citi Points to Turkish Airlines [Until November 30]",
-          "url": "https://upgradedpoints.com/news/citi-points-turkish-airlines-transfer-bonus/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "Transfer Citi ThankYou Points To Turkish Miles&Smiles With 40% Bonus: Worth It?",
-          "url": "https://onemileatatime.com/deals/citi-turkish-miles-smiles-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ]
-    },
     {
       "id": "chase-ba-30",
       "from": "chase",
@@ -502,6 +326,182 @@
     }
   ],
   "history": [
+    {
+      "id": "c1-flyingblue-20",
+      "from": "c1",
+      "to": "flyingblue",
+      "bonus": 20,
+      "start": null,
+      "end": "2026-11-30",
+      "firstSeen": "2026-11-01",
+      "sources": [
+        {
+          "title": "Capital One Launches 20% Transfer Bonus Air France/KLM Flying Blue",
+          "url": "https://awardwallet.com/news/capital-one-rewards/flying-blue-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "Capital One: 20% Transfer Bonus To AirFrance/KLM Flying Blue (1:1.2)",
+          "url": "https://www.doctorofcredit.com/capital-one-20-transfer-bonus-to-airfrance-klm-flying-blue-11-2-4/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "20% transfer bonus to Air France / KLM Flying Blue from Capital One",
+          "url": "https://frequentmiler.com/20-transfer-bonus-to-air-france-klm-flying-blue-from-capital-one/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Transfer Capital One Miles To Air France-KLM Flying Blue With 20% Bonus: Worth It?",
+          "url": "https://onemileatatime.com/deals/capital-one-flying-blue-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        },
+        {
+          "title": "Capital One Offering 20% Transfer Bonus to Flying Blue [Until November 30]",
+          "url": "https://upgradedpoints.com/news/capital-one-flying-blue-transfer-bonus/",
+          "feed": "Upgraded Points"
+        }
+      ],
+      "endSource": "https://awardwallet.com/news/capital-one-rewards/flying-blue-transfer-bonus/"
+    },
+    {
+      "id": "amex-virgin-30",
+      "from": "amex",
+      "to": "virgin",
+      "bonus": 30,
+      "start": null,
+      "end": "2026-11-30",
+      "firstSeen": "2026-11-02",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://rewards.americanexpress.com/myca/loyalty/us/catalog/view/ptlanding/detail/5629f184e4b0b3d3bd79cc43?tier=PR&intlink=us-mr-c463%7Cweb%7Caw%7Cmr%7Cxferair%7Cprtb&mrk=BC4EE450F1BA9CE370EF63D1528F966E",
+          "feed": "rewards.americanexpress.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://global.americanexpress.com/rewards/transfer",
+          "feed": "global.americanexpress.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://www.virginatlantic.com/en-US/flying-club/spend-points/reward-seats/saver-reward-seats",
+          "feed": "virginatlantic.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://www.virginatlantic.com/en-US/flying-club/airline-partners/delta-air-lines",
+          "feed": "virginatlantic.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://www.virginatlantic.com/en-US/flying-club/airline-partners/all-nippon-airways",
+          "feed": "virginatlantic.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://global.americanexpress.com/rewards/transfer?utm_campaign=the-points-guy&utm_content=409359&utm_medium=syndication&utm_source=The+Points+Guy",
+          "feed": "global.americanexpress.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://www.americanexpress.com/content/dam/amex/us/rewards/membership-rewards/mr-terms-conditions-september-2026.pdf?mrlinknav=footer-tandc&utm_campaign=the-points-guy&utm_content=409359&utm_medium=syndication&utm_source=The+Points+Guy",
+          "feed": "americanexpress.com"
+        },
+        {
+          "title": "Offer page",
+          "url": "https://www.virginatlantic.com/en-US",
+          "feed": "virginatlantic.com"
+        },
+        {
+          "title": "Transfer Amex Membership Rewards Points to Virgin Atlantic Flying Club With a 30% Bonus",
+          "url": "https://awardwallet.com/news/amex-membership-rewards/virgin-atlantic-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "American Express Transfer Bonus: 30% To Virgin Atlantic",
+          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-virgin-atlantic-8/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Get a 30% bonus transferring Amex Membership Rewards to Virgin Atlantic",
+          "url": "https://frequentmiler.com/30-percent-transfer-bonus-american-express-membership-rewards-virgin-atlantic/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "30% Transfer Bonus From Amex Membership Rewards to Virgin Atlantic Flying Club",
+          "url": "https://upgradedpoints.com/news/amex-virgin-atlantic-transfer-bonus/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "Transfer Amex Points To Virgin Atlantic Flying Club With 30% Bonus: Worth It?",
+          "url": "https://onemileatatime.com/deals/amex-virgin-atlantic-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        },
+        {
+          "title": "It’s Back: Transfer Bonus From Amex Membership Rewards® to Virgin Atlantic Flying Club",
+          "url": "https://upgradedpoints.com/news/american-express-virgin-atlantic-transfer-bonus/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "How to book your dream trip to London with the American Express and Virgin Atlantic Flying Club 30% transfer bonus",
+          "url": "https://thepointsguy.com/loyalty-programs/amex-virgin-transfer-bonus-dream-trip/",
+          "feed": "The Points Guy"
+        },
+        {
+          "title": "How I’d Fly to London With Virgin Atlantic for 5,000 Amex Points",
+          "url": "https://upgradedpoints.com/news/amex-virgin-atlantic-transfer-bonus-london/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "3 Best Ways To Use Virgin Atlantic Points With Amex’s 30% Transfer Bonus",
+          "url": "https://upgradedpoints.com/news/best-ways-use-virgin-atlantic-points-amex-transfer-bonus/",
+          "feed": "Upgraded Points"
+        }
+      ],
+      "endSource": "https://awardwallet.com/news/amex-membership-rewards/virgin-atlantic-transfer-bonus/"
+    },
+    {
+      "id": "citi-turkish-40",
+      "from": "citi",
+      "to": "turkish",
+      "bonus": 40,
+      "start": null,
+      "end": "2026-11-30",
+      "firstSeen": "2026-11-03",
+      "endSource": "https://upgradedpoints.com/news/citi-points-turkish-airlines-transfer-bonus/",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://www.turkishairlines.com/en-us/miles-and-smiles/campaigns/earn-40-percent-extra-miles-with-citi/index.html",
+          "feed": "turkishairlines.com"
+        },
+        {
+          "title": "Transfer Citi ThankYou® Points to Turkish Miles & Smiles With a 40% Transfer Bonus",
+          "url": "https://awardwallet.com/news/citi-thankyou-rewards/turkish-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "Get a 40% transfer bonus from Citi ThankYou to Turkish Miles&Smiles",
+          "url": "https://frequentmiler.com/40-percent-transfer-bonus-citi-thankyou-turkish-milesandsmiles/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Citi ThankYou Points 40% Transfer Bonus To Turkish Airlines Miles & Smiles (1:1.4)",
+          "url": "https://www.doctorofcredit.com/citi-thankyou-points-40-transfer-bonus-to-turkish-airlines-miles-smiles-11-4-2/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Get a 40% Bonus When You Transfer Citi Points to Turkish Airlines [Until November 30]",
+          "url": "https://upgradedpoints.com/news/citi-points-turkish-airlines-transfer-bonus/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "Transfer Citi ThankYou Points To Turkish Miles&Smiles With 40% Bonus: Worth It?",
+          "url": "https://onemileatatime.com/deals/citi-turkish-miles-smiles-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ]
+    },
     {
       "id": "c1-virginred-30",
       "from": "c1",
