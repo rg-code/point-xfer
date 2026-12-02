@@ -1,88 +1,7 @@
 {
-  "updatedAt": "2026-12-01T07:00:13.425Z",
+  "updatedAt": "2026-12-02T05:53:08.463Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "chase-ba-30",
-      "from": "chase",
-      "to": "ba",
-      "bonus": 30,
-      "start": null,
-      "end": "2026-12-01",
-      "firstSeen": "2026-11-01",
-      "sources": [
-        {
-          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
-          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
-          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
-          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ],
-      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
-    },
-    {
-      "id": "chase-iberia-30",
-      "from": "chase",
-      "to": "iberia",
-      "bonus": 30,
-      "start": null,
-      "end": "2026-12-01",
-      "firstSeen": "2026-11-01",
-      "sources": [
-        {
-          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
-          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
-          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
-          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ],
-      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
-    },
-    {
-      "id": "chase-aerlingus-30",
-      "from": "chase",
-      "to": "aerlingus",
-      "bonus": 30,
-      "start": null,
-      "end": "2026-12-01",
-      "firstSeen": "2026-11-01",
-      "sources": [
-        {
-          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
-          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
-          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
-          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ],
-      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
-    },
     {
       "id": "c1-emirates-30",
       "from": "c1",
@@ -326,6 +245,87 @@
     }
   ],
   "history": [
+    {
+      "id": "chase-ba-30",
+      "from": "chase",
+      "to": "ba",
+      "bonus": 30,
+      "start": null,
+      "end": "2026-12-01",
+      "firstSeen": "2026-11-01",
+      "sources": [
+        {
+          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
+          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
+          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
+          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ],
+      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
+    },
+    {
+      "id": "chase-iberia-30",
+      "from": "chase",
+      "to": "iberia",
+      "bonus": 30,
+      "start": null,
+      "end": "2026-12-01",
+      "firstSeen": "2026-11-01",
+      "sources": [
+        {
+          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
+          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
+          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
+          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ],
+      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
+    },
+    {
+      "id": "chase-aerlingus-30",
+      "from": "chase",
+      "to": "aerlingus",
+      "bonus": 30,
+      "start": null,
+      "end": "2026-12-01",
+      "firstSeen": "2026-11-01",
+      "sources": [
+        {
+          "title": "Chase Ultimate Rewards: 30% Transfer Bonus To Avios (1:1.3)",
+          "url": "https://www.doctorofcredit.com/chase-ultimate-rewards-30-transfer-bonus-to-avios-11-3/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Get a 30% bonus when transferring Chase Ultimate Rewards to Avios programs (BA, Iberia, & Aer Lingus)",
+          "url": "https://frequentmiler.com/get-a-30-bonus-when-transferring-chase-ultimate-rewards-to-avios-programs-ba-iberia-aer-lingus/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Transfer Chase Points To British Airways, Iberia, Aer Lingus, With 30% Bonus",
+          "url": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ],
+      "endSource": "https://onemileatatime.com/deals/chase-british-airways-transfer-bonus/"
+    },
     {
       "id": "c1-flyingblue-20",
       "from": "c1",
