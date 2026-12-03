@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-02T05:53:08.463Z",
+  "updatedAt": "2026-12-03T07:46:17.897Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "c1-emirates-30",
-      "from": "c1",
-      "to": "emirates",
-      "bonus": 30,
-      "start": null,
-      "end": null,
-      "assumedEnd": "2026-12-02",
-      "firstSeen": "2026-11-02",
-      "sources": [
-        {
-          "title": "Capital One Adds New Airline Partner With 30% Bonus—Book Emirates Business Class Without Fuel Surcharges",
-          "url": "https://viewfromthewing.com/capital-one-adds-new-airline-partner-with-30-bonus-book-emirates-business-class-without-fuel-surcharges/",
-          "feed": "View from the Wing"
-        }
-      ]
-    },
     {
       "id": "chase-wyndham-30",
       "from": "chase",
@@ -6605,6 +6588,23 @@
         }
       ],
       "archived": true
+    },
+    {
+      "id": "c1-emirates-30",
+      "from": "c1",
+      "to": "emirates",
+      "bonus": 30,
+      "start": null,
+      "end": null,
+      "assumedEnd": "2026-12-02",
+      "firstSeen": "2026-11-02",
+      "sources": [
+        {
+          "title": "Capital One Adds New Airline Partner With 30% Bonus—Book Emirates Business Class Without Fuel Surcharges",
+          "url": "https://viewfromthewing.com/capital-one-adds-new-airline-partner-with-30-bonus-book-emirates-business-class-without-fuel-surcharges/",
+          "feed": "View from the Wing"
+        }
+      ]
     }
   ]
 }
