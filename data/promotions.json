@@ -1,44 +1,7 @@
 {
-  "updatedAt": "2026-12-04T06:51:42.037Z",
+  "updatedAt": "2026-12-11T05:57:49.347Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "amex-marriott-35",
-      "from": "amex",
-      "to": "marriott",
-      "bonus": 35,
-      "start": null,
-      "end": "2026-12-10",
-      "firstSeen": "2026-10-20",
-      "endSource": "https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/",
-      "sources": [
-        {
-          "title": "Transfer Amex Membership Rewards to Marriott With a 35% Bonus — But Is It Worth It?",
-          "url": "https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "Get a 35% transfer bonus from Amex Membership Rewards to Marriott Bonvoy",
-          "url": "https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "American Express Transfer Bonus: 35% To Marriott (1:1.35)",
-          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-35-to-marriott-11-35-2/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "New 35% Transfer Bonus From Amex Membership Rewards to Marriott Bonvoy [Ends Dec. 10]",
-          "url": "https://upgradedpoints.com/news/amex-marriott-bonvoy-transfer-bonus/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "Transfer Amex Points To Marriott Bonvoy With 35% Bonus: Worth It?",
-          "url": "https://onemileatatime.com/deals/amex-marriott-bonvoy-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ]
-    },
     {
       "id": "c1-ba-15",
       "from": "c1",
@@ -169,6 +132,43 @@
     }
   ],
   "history": [
+    {
+      "id": "amex-marriott-35",
+      "from": "amex",
+      "to": "marriott",
+      "bonus": 35,
+      "start": null,
+      "end": "2026-12-10",
+      "firstSeen": "2026-10-20",
+      "endSource": "https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/",
+      "sources": [
+        {
+          "title": "Transfer Amex Membership Rewards to Marriott With a 35% Bonus — But Is It Worth It?",
+          "url": "https://awardwallet.com/news/amex-membership-rewards/marriott-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "Get a 35% transfer bonus from Amex Membership Rewards to Marriott Bonvoy",
+          "url": "https://frequentmiler.com/35-percent-transfer-bonus-american-express-membership-rewards-marriott-bonvoy/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "American Express Transfer Bonus: 35% To Marriott (1:1.35)",
+          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-35-to-marriott-11-35-2/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "New 35% Transfer Bonus From Amex Membership Rewards to Marriott Bonvoy [Ends Dec. 10]",
+          "url": "https://upgradedpoints.com/news/amex-marriott-bonvoy-transfer-bonus/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "Transfer Amex Points To Marriott Bonvoy With 35% Bonus: Worth It?",
+          "url": "https://onemileatatime.com/deals/amex-marriott-bonvoy-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ]
+    },
     {
       "id": "chase-wyndham-30",
       "from": "chase",
