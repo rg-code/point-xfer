@@ -1,24 +1,7 @@
 {
-  "updatedAt": "2026-12-14T14:27:45.665Z",
+  "updatedAt": "2026-12-15T12:46:55.495Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "c1-ba-15",
-      "from": "c1",
-      "to": "ba",
-      "bonus": 15,
-      "start": null,
-      "end": "2026-12-14",
-      "firstSeen": "2026-11-15",
-      "endSource": "https://awardwallet.com/news/airlines/qatar-airways-transfer-bonus/",
-      "sources": [
-        {
-          "title": "Capital One to Avios Up to 15% Transfer Bonus: Book Qsuites From 61k Miles, Cheap Partner Awards, and More",
-          "url": "https://awardwallet.com/news/airlines/qatar-airways-transfer-bonus/",
-          "feed": "AwardWallet"
-        }
-      ]
-    },
     {
       "id": "c1-qatar-15",
       "from": "c1",
@@ -140,14 +123,29 @@
       "firstSeen": "2026-12-14",
       "sources": [
         {
+          "title": "Offer page",
+          "url": "https://rewards.americanexpress.com/myca/loyalty/us/catalog/view/ptlanding/detail/5629f189e4b0b3d3bd79cc4f?tier=MR",
+          "feed": "rewards.americanexpress.com"
+        },
+        {
           "title": "Amex Launches 30% Transfer Bonus to Hilton Honors: Get 2.6 Hilton Points per Membership Rewards Point",
           "url": "https://awardwallet.com/news/amex-membership-rewards/hilton-transfer-bonus/",
           "feed": "AwardWallet"
         },
         {
+          "title": "American Express Transfer Bonus: 30% To Hilton Honors (1:2.6)",
+          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-30-to-hilton-honors-12-6-7/",
+          "feed": "Doctor of Credit"
+        },
+        {
           "title": "Transfer Amex Points To Hilton Honors With 30% Bonus: Worth It?",
           "url": "https://onemileatatime.com/deals/amex-hilton-transfer-bonus/",
           "feed": "One Mile at a Time"
+        },
+        {
+          "title": "Get a 30% Bonus When You Transfer Amex Points to Hilton Honors [Until December 31]",
+          "url": "https://upgradedpoints.com/news/amex-hilton-transfer-bonus/",
+          "feed": "Upgraded Points"
         }
       ],
       "endSource": "https://onemileatatime.com/deals/amex-hilton-transfer-bonus/"
