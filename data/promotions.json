@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-17T01:27:23.473Z",
+  "updatedAt": "2026-12-17T22:13:56.923Z",
   "historySince": "2023-01-01",
   "promotions": [
+    {
+      "id": "rove-turkish-65",
+      "from": "rove",
+      "to": "turkish",
+      "bonus": 65,
+      "start": null,
+      "end": "2026-12-24",
+      "firstSeen": "2026-12-17",
+      "endSource": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://www.turkishairlines.com/en-int/miles-and-smiles/redeem-miles/redeem-miles-on-flights/turkish-airlines-award-tickets/",
+          "feed": "turkishairlines.com"
+        },
+        {
+          "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
+          "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+          "feed": "Frequent Miler"
+        }
+      ]
+    },
     {
       "id": "chase-virgin-40",
       "from": "chase",
