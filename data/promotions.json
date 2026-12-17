@@ -1,49 +1,7 @@
 {
-  "updatedAt": "2026-12-16T07:01:35.083Z",
+  "updatedAt": "2026-12-17T01:27:23.473Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "amex-lifemiles-10",
-      "from": "amex",
-      "to": "lifemiles",
-      "bonus": 10,
-      "start": null,
-      "end": "2026-12-16",
-      "firstSeen": "2026-11-16",
-      "endSource": "https://upgradedpoints.com/news/amex-avianca-transfer-bonus/",
-      "sources": [
-        {
-          "title": "Offer page",
-          "url": "https://www.lifemiles.com/deals/detail-page/0224US01",
-          "feed": "lifemiles.com"
-        },
-        {
-          "title": "Get a 10% Transfer Bonus on Amex Membership Rewards Points Transfers to Avianca LifeMiles",
-          "url": "https://awardwallet.com/news/amex-membership-rewards/avianca-lifemiles-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "10% transfer bonus to Avianca Lifemiles from Amex Membership Rewards",
-          "url": "https://frequentmiler.com/10-transfer-bonus-to-avianca-lifemiles-from-amex-membership-rewards/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "American Express Transfer Bonus: 10% To Avianca LifeMiles (1:1.10)",
-          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-10-to-avianca-lifemiles-11-10/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Transfer Amex Points to Avianca Lifemiles With a 10% Bonus [Until December 16]",
-          "url": "https://upgradedpoints.com/news/amex-avianca-transfer-bonus/",
-          "feed": "Upgraded Points"
-        },
-        {
-          "title": "Transfer Amex Points To Avianca Lifemiles With 10% Bonus: Worth It?",
-          "url": "https://onemileatatime.com/deals/amex-avianca-lifemiles-transfer-bonus/",
-          "feed": "One Mile at a Time"
-        }
-      ]
-    },
     {
       "id": "chase-virgin-40",
       "from": "chase",
@@ -120,6 +78,48 @@
     }
   ],
   "history": [
+    {
+      "id": "amex-lifemiles-10",
+      "from": "amex",
+      "to": "lifemiles",
+      "bonus": 10,
+      "start": null,
+      "end": "2026-12-16",
+      "firstSeen": "2026-11-16",
+      "endSource": "https://upgradedpoints.com/news/amex-avianca-transfer-bonus/",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://www.lifemiles.com/deals/detail-page/0224US01",
+          "feed": "lifemiles.com"
+        },
+        {
+          "title": "Get a 10% Transfer Bonus on Amex Membership Rewards Points Transfers to Avianca LifeMiles",
+          "url": "https://awardwallet.com/news/amex-membership-rewards/avianca-lifemiles-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "10% transfer bonus to Avianca Lifemiles from Amex Membership Rewards",
+          "url": "https://frequentmiler.com/10-transfer-bonus-to-avianca-lifemiles-from-amex-membership-rewards/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "American Express Transfer Bonus: 10% To Avianca LifeMiles (1:1.10)",
+          "url": "https://www.doctorofcredit.com/american-express-transfer-bonus-10-to-avianca-lifemiles-11-10/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Transfer Amex Points to Avianca Lifemiles With a 10% Bonus [Until December 16]",
+          "url": "https://upgradedpoints.com/news/amex-avianca-transfer-bonus/",
+          "feed": "Upgraded Points"
+        },
+        {
+          "title": "Transfer Amex Points To Avianca Lifemiles With 10% Bonus: Worth It?",
+          "url": "https://onemileatatime.com/deals/amex-avianca-lifemiles-transfer-bonus/",
+          "feed": "One Mile at a Time"
+        }
+      ]
+    },
     {
       "id": "amex-marriott-35",
       "from": "amex",
