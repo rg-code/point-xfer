@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:13:56.923Z",
+  "updatedAt": "2026-12-18T16:21:20.015Z",
   "historySince": "2023-01-01",
   "promotions": [
     {
@@ -18,9 +18,46 @@
           "feed": "turkishairlines.com"
         },
         {
+          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
           "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
           "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
           "feed": "Frequent Miler"
+        },
+        {
+          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
+          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
+          "feed": "The Points Guy"
+        }
+      ]
+    },
+    {
+      "id": "rove-jal-65",
+      "from": "rove",
+      "to": "jal",
+      "bonus": 65,
+      "start": null,
+      "end": "2026-12-24",
+      "firstSeen": "2026-12-18",
+      "endSource": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "sources": [
+        {
+          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+          "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
+          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
+          "feed": "The Points Guy"
         }
       ]
     },
@@ -97,6 +134,23 @@
         }
       ],
       "endSource": "https://onemileatatime.com/deals/amex-hilton-transfer-bonus/"
+    },
+    {
+      "id": "rove-copa-65",
+      "from": "rove",
+      "to": "copa",
+      "bonus": 65,
+      "start": null,
+      "end": null,
+      "assumedEnd": "2027-01-17",
+      "firstSeen": "2026-12-18",
+      "sources": [
+        {
+          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+          "feed": "AwardWallet"
+        }
+      ]
     }
   ],
   "history": [
