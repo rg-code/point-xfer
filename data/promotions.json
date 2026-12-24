@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:09:16.056Z",
+  "updatedAt": "2026-12-24T23:03:39.678Z",
   "historySince": "2023-01-01",
   "promotions": [
     {
@@ -144,6 +144,28 @@
         }
       ],
       "endSource": "https://onemileatatime.com/deals/amex-hilton-transfer-bonus/"
+    },
+    {
+      "id": "chase-aeroplan-10",
+      "from": "chase",
+      "to": "aeroplan",
+      "bonus": 10,
+      "start": null,
+      "end": "2026-12-31",
+      "firstSeen": "2026-12-24",
+      "endSource": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://creditcards.chase.com/a1/Aircanada/115knaepq426?CELL=6RJ4",
+          "feed": "creditcards.chase.com"
+        },
+        {
+          "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
+          "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
+          "feed": "Doctor of Credit"
+        }
+      ]
     },
     {
       "id": "rove-copa-65",
