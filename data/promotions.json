@@ -1,76 +1,7 @@
 {
-  "updatedAt": "2026-12-24T23:03:39.678Z",
+  "updatedAt": "2026-12-25T06:23:46.767Z",
   "historySince": "2023-01-01",
   "promotions": [
-    {
-      "id": "rove-turkish-65",
-      "from": "rove",
-      "to": "turkish",
-      "bonus": 65,
-      "start": null,
-      "end": "2026-12-24",
-      "firstSeen": "2026-12-17",
-      "endSource": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
-      "sources": [
-        {
-          "title": "Offer page",
-          "url": "https://www.turkishairlines.com/en-int/miles-and-smiles/redeem-miles/redeem-miles-on-flights/turkish-airlines-award-tickets/",
-          "feed": "turkishairlines.com"
-        },
-        {
-          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
-          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
-          "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Rove Miles: Up To 65% Transfer Bonus To Turkish Airlines & Japan Airlines",
-          "url": "https://www.doctorofcredit.com/rove-miles-up-to-65-transfer-bonus-to-turkish-airlines-japan-airlines/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
-          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
-          "feed": "The Points Guy"
-        }
-      ]
-    },
-    {
-      "id": "rove-jal-65",
-      "from": "rove",
-      "to": "jal",
-      "bonus": 65,
-      "start": null,
-      "end": "2026-12-24",
-      "firstSeen": "2026-12-18",
-      "endSource": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
-      "sources": [
-        {
-          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
-          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
-          "feed": "AwardWallet"
-        },
-        {
-          "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
-          "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
-          "feed": "Frequent Miler"
-        },
-        {
-          "title": "Rove Miles: Up To 65% Transfer Bonus To Turkish Airlines & Japan Airlines",
-          "url": "https://www.doctorofcredit.com/rove-miles-up-to-65-transfer-bonus-to-turkish-airlines-japan-airlines/",
-          "feed": "Doctor of Credit"
-        },
-        {
-          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
-          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
-          "feed": "The Points Guy"
-        }
-      ]
-    },
     {
       "id": "chase-virgin-40",
       "from": "chase",
@@ -186,6 +117,75 @@
     }
   ],
   "history": [
+    {
+      "id": "rove-turkish-65",
+      "from": "rove",
+      "to": "turkish",
+      "bonus": 65,
+      "start": null,
+      "end": "2026-12-24",
+      "firstSeen": "2026-12-17",
+      "endSource": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+      "sources": [
+        {
+          "title": "Offer page",
+          "url": "https://www.turkishairlines.com/en-int/miles-and-smiles/redeem-miles/redeem-miles-on-flights/turkish-airlines-award-tickets/",
+          "feed": "turkishairlines.com"
+        },
+        {
+          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "50%-65% transfer bonus to Turkish Miles&Smiles from Rove Miles",
+          "url": "https://frequentmiler.com/50-65-transfer-bonus-to-turkish-milessmiles-from-rove-miles/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Rove Miles: Up To 65% Transfer Bonus To Turkish Airlines & Japan Airlines",
+          "url": "https://www.doctorofcredit.com/rove-miles-up-to-65-transfer-bonus-to-turkish-airlines-japan-airlines/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
+          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
+          "feed": "The Points Guy"
+        }
+      ]
+    },
+    {
+      "id": "rove-jal-65",
+      "from": "rove",
+      "to": "jal",
+      "bonus": 65,
+      "start": null,
+      "end": "2026-12-24",
+      "firstSeen": "2026-12-18",
+      "endSource": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "sources": [
+        {
+          "title": "Rove Transfer Bonuses: Up to 65% Bonus to JAL and Turkish Airlines, up to 55% Bonus to Copa",
+          "url": "https://awardwallet.com/news/rove-miles/rove-transfer-bonus/",
+          "feed": "AwardWallet"
+        },
+        {
+          "title": "Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+          "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+          "feed": "Frequent Miler"
+        },
+        {
+          "title": "Rove Miles: Up To 65% Transfer Bonus To Turkish Airlines & Japan Airlines",
+          "url": "https://www.doctorofcredit.com/rove-miles-up-to-65-transfer-bonus-to-turkish-airlines-japan-airlines/",
+          "feed": "Doctor of Credit"
+        },
+        {
+          "title": "Rove offers up to 65% transfer bonuses to Turkish Airlines and Japan Airlines",
+          "url": "https://thepointsguy.com/news/rove-turkish-japan-airlines-transfer-bonuses/",
+          "feed": "The Points Guy"
+        }
+      ]
+    },
     {
       "id": "amex-lifemiles-10",
       "from": "amex",
