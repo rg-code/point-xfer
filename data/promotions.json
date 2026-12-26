@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:23:46.767Z",
+  "updatedAt": "2026-12-26T02:24:44.632Z",
   "historySince": "2023-01-01",
   "promotions": [
     {
@@ -95,6 +95,23 @@
           "title": "(Update) Chase Aeroplan Card Refresh: 115,000 Points Bonus, $195 Annual Fee, Keeps PYB, Adds Air Canada Benefits",
           "url": "https://www.doctorofcredit.com/chase-aeroplan-card-refresh-115000-points-bonus-195-annual-fee-keeps-pyb-adds-air-canada-benefits/",
           "feed": "Doctor of Credit"
+        }
+      ]
+    },
+    {
+      "id": "rove-jal-65",
+      "from": "rove",
+      "to": "jal",
+      "bonus": 65,
+      "start": null,
+      "end": "2026-12-31",
+      "firstSeen": "2026-12-25",
+      "endSource": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+      "sources": [
+        {
+          "title": "(Extended) Up to 65% transfer bonus to Japan Airlines Mileage Bank from Rove Miles",
+          "url": "https://frequentmiler.com/up-to-65-transfer-bonus-to-japan-airlines-mileage-bank-from-rove-miles/",
+          "feed": "Frequent Miler"
         }
       ]
     },
